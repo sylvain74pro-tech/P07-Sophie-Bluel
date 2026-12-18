@@ -12,3 +12,7 @@ La galerie utilise une API REST. Les visiteurs peuvent filtrer les projets par c
 4. Ouvrir FrontEnd/index.html avec Live Server dans VS Code.
 
 La base SQLite et les images de démonstration proviennent du kit de départ OpenClassrooms. Le code est issu de la version b69ff88 du projet.
+
+projet 7 
+
+npm start
